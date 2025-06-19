@@ -150,24 +150,24 @@
   line-height: 100%;
   width: 860px;
   height: 60px;
-  border-radius: 12px;
+  border-radius: 30px;
   border: 1px solid rgba(64, 71, 86, 0.25);
-  padding: 0 85px 0 20px;
+  padding: 0 100px 0 30px;
   background-color: rgba(255, 255, 255, 0.05);
   outline: none;
 }
 
 .searchButton {
-  width: 65px;
+  width: 80px;
   height: 60px;
-  border-radius: 0px 12px 12px 0px;
+  border-radius: 0px 30px 30px 0px;
   border: none;
   border-left: 1px solid rgba(64, 71, 86, 0.25);
   display: flex;
   align-items: center;
   justify-content: center;
   cursor: pointer;
-  margin-left: -65px;
+  margin-left: -80px;
   background-color: rgba(64, 71, 86, 0.05);
   position: relative;
   z-index: 1;
@@ -178,12 +178,16 @@
   height: 27px;
   stroke: rgba(117, 117, 117, 1);
   stroke-width: 4px;
+  display: block;
+  margin: 0;
+  padding: 0;
+  transform: translateX(-2px);
 }
 
 .drawButton {
   width: 85px;
   height: 60px;
-  border-radius: 12px;
+  border-radius: 30px;
   border: 1px solid rgba(64, 71, 86, 0.25);
   display: flex;
   align-items: center;
